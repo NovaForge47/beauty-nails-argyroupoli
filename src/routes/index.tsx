@@ -52,16 +52,14 @@ const spacePhotos = [
 ];
 
 const workPhotos = [
-  { src: "/images/work-2.jpg", alt: "Γαλλικό μανικιούρ με μαύρη λεπτομέρεια" },
-  { src: "/images/work-3.jpg", alt: "Γαλλικό μανικιούρ σε πορτοκαλί απόχρωση" },
-  { src: "/images/work-5.jpg", alt: "Stiletto nails σε nude απόχρωση" },
-  { src: "/images/work-6.jpg", alt: "Γαλλικό κίτρινο με 3D floral nail art" },
-  { src: "/images/work-7.jpg", alt: "Stiletto nude μανικιούρ" },
-  { src: "/images/work-8.jpg", alt: "Almond nails με chrome silver tips" },
-  { src: "/images/work-9.jpg", alt: "Baby boomer ombre μανικιούρ" },
-  { src: "/images/work-10.jpg", alt: "Γαλλικό ροζ με κίτρινο pedicure" },
-  { src: "/images/work-11.jpg", alt: "Λευκό γαλλικό με μαύρη γραμμή" },
-  { src: "/images/work-12.jpg", alt: "Κλασικό ροζ γαλλικό μανικιούρ" },
+  { src: "/images/work-13.jpg", alt: "Γαλλικό μανικιούρ σε nude απόχρωση με λευκές άκρες" },
+  { src: "/images/work-14.jpg", alt: "Αλμόντ νύχια σε nude-gel με ασημένια διακοσμητικά" },
+  { src: "/images/work-15.jpg", alt: "Μανικιούρ gel σε baby pink απόχρωση" },
+  { src: "/images/work-16.jpg", alt: "Μανικιούρ gel σε dusty rose απόχρωση" },
+  { src: "/images/work-17.jpg", alt: "Nude γαλλικό με μαύρες άκρες, 3D λουλούδια και περλίτσες" },
+  { src: "/images/work-18.jpg", alt: "Πράσινο cat-eye gel μανικιούρ" },
+  { src: "/images/work-19.jpg", alt: "Μπεζ-καφέ cat-eye gel μανικιούρ" },
+  { src: "/images/work-20.jpg", alt: "Μπορντό cat-eye gel μανικιούρ με ασημένια λάμψη" },
 ];
 
 
